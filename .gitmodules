@@ -1,0 +1,3 @@
+[submodule ".cuv"]
+	path = .cuv
+	url = ../CUV.git
